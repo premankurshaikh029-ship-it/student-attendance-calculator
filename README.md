@@ -1,4 +1,4 @@
-# AttendEase — Student Attendance Calculator
+# Student Attendance Calculator
 
 A responsive attendance website built mainly with **Python (Flask)**. Python handles routing, sample records, input validation, percentage calculations and eligibility decisions. HTML creates the page, CSS styles it, and a small JavaScript file provides table search.
 
